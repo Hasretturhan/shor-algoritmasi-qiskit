@@ -1,6 +1,6 @@
 # Shor Algoritması ile Çarpanlara Ayırma (Qiskit)
 
-4 ve 6 bitlik yarı asal sayıların Shor algoritmasıyla çarpanlarına ayrılması. Fırat Üniversitesi Kuantum Bilişimi yüksek lisans dersi final ödevi.
+4 ve 6 bitlik yarı asal sayıların Shor algoritmasıyla çarpanlarına ayrılması. 
 
 - **N=15:** Qiskit Aer simülatörü ve gerçek cihaz (`ibm_kingston`)
 - **N=33, 35, 39, 51, 55, 57:** Qiskit Aer simülatörü
